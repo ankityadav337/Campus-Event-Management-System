@@ -1,1 +1,1 @@
-# MCA-Project
+Campus Event Management System
