@@ -1,1 +1,3 @@
 Campus Event Management System
+gpt conversation 
+https://chatgpt.com/share/6b1cd210-3774-83ec-8e34-ccce26af2029
